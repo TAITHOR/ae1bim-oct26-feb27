@@ -2,7 +2,7 @@
 
 Actividad AE1 – Uso de ORM con SqlAlchemy (Red de clínicas veterinarias)
 
-**Estudiante:** José luis Gutiérrez Herrera
+**Estudiante:** José Luis Gutiérrez Herrera
 **Universidad:** UTPL – Desarrollo Basado en Plataformas Web
 
 ## Entidades
